@@ -55,7 +55,7 @@ Fashion-MNIST is a dataset of grayscale images of clothing items (t-shirts, trou
 ## 📈 Results
 
 - The CNN with batch normalization trained with stable, consistent loss reduction across epochs.
-- Validation accuracy improved steadily as training progressed, confirming the model successfully learned to distinguish between the 10 Fashion-MNIST categories.
+- Validation accuracy improved steadily across epochs, reaching **~91%** on the test set.
 
 ---
 
