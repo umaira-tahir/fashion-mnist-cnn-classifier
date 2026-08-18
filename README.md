@@ -1,8 +1,6 @@
 # 👗 Fashion-MNIST CNN Classifier
 
-An image classification project that classifies clothing items from the Fashion-MNIST dataset using a custom Convolutional Neural Network built with PyTorch.
-
-Developed as the final project for the **IBM AI Engineering Professional Certificate** (Deep Learning with PyTorch course).
+An image classification project that classifies clothing items from the Fashion-MNIST dataset using a custom Convolutional Neural Network built with PyTorch, featuring batch normalization for improved training stability and optimized training performance.
 
 ---
 
